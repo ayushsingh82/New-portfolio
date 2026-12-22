@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Menu from "./Menu";
+import NavPet from "./NavPet";
 import Parachute from "./Parachute";
 
 // Forward-and-back loop baked into the file, so it stays at full 1080p.
@@ -18,6 +19,7 @@ export default function Hero() {
       <Parachute />
       <nav className="topnav">
         <a href="#top" className="brand">Ayush Singh</a>
+        <NavPet />
         <a className="btn hello" href="#contact">Say hello</a>
         <Menu />
       </nav>
