@@ -10,7 +10,6 @@ type Stop = { title: string; sub?: string; when: string; logo?: string; points?:
 export default function Ride({ stops }: { stops: Stop[] }) {
   const ref = useRef<HTMLDivElement>(null);
   const [at, setAt] = useState(0);
-  const stop = stops[at];
 
   useEffect(() => {
     const el = ref.current!;
@@ -53,14 +52,18 @@ export default function Ride({ stops }: { stops: Stop[] }) {
           ))}
         </div>
         <div className="ride-box">
-          <article key={stop.title}>
-            <div className="ride-head">
-              <h3>{stop.title}</h3>
-              <time>{stop.when}</time>
-            </div>
-            <b>{stop.sub}</b>
-            {!!stop.points?.length && <ul className="points">{stop.points.map((point) => <li key={point}>{point}</li>)}</ul>}
-          </article>
+          {/* Every job is laid in the same cell, so the box keeps the height of the longest one. */}
+          {stops.map((job, i) => (
+            <article key={job.title} className={i === at ? "on" : ""} aria-hidden={i !== at}>
+              <div className="ride-head">
+                <Image src={job.logo!} alt="" width={46} height={46} unoptimized />
+                <h3>{job.title}</h3>
+                <time>{job.when}</time>
+              </div>
+              <b className="role"><i aria-hidden="true">→</i> {job.sub}</b>
+              {!!job.points?.length && <ul className="points">{job.points.map((point) => <li key={point}>{point}</li>)}</ul>}
+            </article>
+          ))}
         </div>
         <div className="road" aria-hidden="true">
           <div className="coach">

@@ -717,3 +717,20 @@ section[id], #experience .ride { scroll-margin-top: 82px; }
   .scene .road { flex: 1; min-height: 0; display: flex; flex-direction: column; margin-top: 8px; }
   .scene .road .bridge { flex: 1; height: auto; min-height: 130px; }
 }
+
+/* Job box: one size for every company, with its logo inside and an arrow before the role. */
+.ride-box { display: grid; }
+.scene .ride-box article { grid-area: 1 / 1; visibility: hidden; animation: none; }
+.scene .ride-box article.on { visibility: visible; animation: rise 0.4s ease; }
+.ride-head { align-items: center; justify-content: flex-start; gap: 12px; }
+.ride-head img { width: 46px; height: 46px; flex: none; border-radius: 12px; object-fit: contain; background: #fff; border: 1px solid #2a3a3026; }
+.ride-head time { margin-left: auto; }
+.scene .role { display: block; margin-top: 6px; }
+.role i { font-style: normal; color: #ee6a1f; font-weight: 800; margin-right: 4px; }
+@media (max-width: 700px) {
+  .ride-head { gap: 8px; }
+  .ride-head img { width: 34px; height: 34px; border-radius: 9px; }
+  .scene .ride-head h3 { font-size: 1.25rem; }
+  .scene .ride-head time { font-size: 0.65rem; }
+}
+@media (prefers-reduced-motion: reduce) { .scene .ride-box article.on { animation: none; } }
