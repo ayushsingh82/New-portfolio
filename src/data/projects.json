@@ -1,0 +1,210 @@
+[
+ {
+  "name": "FreshRoles",
+  "group": "Launched",
+  "description": "Job search with 139,000+ open roles, a companies directory and a job map.",
+  "repo": "",
+  "live": "https://www.freshroles.in/",
+  "image": "/projects/freshroles.jpg"
+ },
+ {
+  "name": "NeXchange",
+  "group": "Cross-chain",
+  "description": "Swap and stake across Solana, Ethereum and NEAR from one NEAR wallet, with no bridging.",
+  "repo": "https://github.com/ayushsingh82/Nexchange",
+  "live": "https://nexchange-near.vercel.app/",
+  "image": "/projects/NeXchange.jpg"
+ },
+ {
+  "name": "AshWallet",
+  "group": "Cross-chain",
+  "description": "Unlinkable addresses on five chains from one NEAR account, with no seed phrases.",
+  "repo": "https://github.com/ayushsingh82/AshWallet",
+  "live": "https://ash-wallet.vercel.app/",
+  "image": "/projects/ashwallet.jpg"
+ },
+ {
+  "name": "AgentCanvas",
+  "group": "Payments",
+  "description": "No-code drag-and-drop builder that deploys AI agents to Cloudflare Workers.",
+  "repo": "https://github.com/ayushsingh82/AgentCanvas",
+  "live": "https://agentcanvas.vercel.app/",
+  "image": "/projects/AgentCanvas.jpg"
+ },
+ {
+  "name": "IncoPay",
+  "group": "Payments",
+  "description": "Private x402-style payments on Solana with confidential token transfers.",
+  "repo": "https://github.com/IncoPay/IncoPay",
+  "live": "https://inco-pay.vercel.app/",
+  "image": "/projects/incopay.jpg"
+ },
+ {
+  "name": "x402-sessions",
+  "group": "Payments",
+  "description": "Sign once, settle many: session-based x402 payments on Stellar.",
+  "repo": "https://github.com/x402-sessions",
+  "live": "https://x402-session-app.vercel.app/",
+  "image": "/projects/x402-sessions.jpg"
+ },
+ {
+  "name": "AgentBazaar",
+  "group": "Payments",
+  "description": "Agent marketplace with pay-per-call x402 payments and on-chain ratings.",
+  "repo": "https://github.com/ayushsingh82/AgentBazaar",
+  "live": "https://agentbazaar.vercel.app/",
+  "image": "/projects/AgentBazaar.jpg"
+ },
+ {
+  "name": "POW",
+  "group": "Payments",
+  "description": "Research funding agent: backers escrow ETH and funds release only against proof of execution in a TEE.",
+  "repo": "https://github.com/ayushsingh82/POW",
+  "live": "",
+  "image": ""
+ },
+ {
+  "name": "BagsMCP",
+  "group": "MCP",
+  "description": "MCP server that exposes Bags APIs as tools for Claude and Cursor.",
+  "repo": "https://github.com/ayushsingh82/BagsMCP",
+  "live": "https://bagsmcp.vercel.app/",
+  "image": "/projects/bagsmcp.jpg"
+ },
+ {
+  "name": "Pacifica-MCP",
+  "group": "MCP",
+  "description": "MCP interface for market data: funding arbitrage, momentum and order-book signals.",
+  "repo": "https://github.com/ayushsingh82/Pacifica-MCP",
+  "live": "",
+  "image": "/projects/pacifica-mcp.jpg"
+ },
+ {
+  "name": "MarketMind",
+  "group": "Analytics",
+  "description": "Market intelligence that explains why prices move, with citations.",
+  "repo": "https://github.com/ayushsingh82/MarketMind",
+  "live": "https://marketmind-soso.vercel.app/",
+  "image": "/projects/marketmind.jpg"
+ },
+ {
+  "name": "DePinsight",
+  "group": "Analytics",
+  "description": "Analytics dashboard for DePIN token metrics and revenue.",
+  "repo": "https://github.com/ayushsingh82/DePinsight",
+  "live": "https://de-pinsight.vercel.app/",
+  "image": "/projects/depinsight.jpg"
+ },
+ {
+  "name": "InsightOps",
+  "group": "Analytics",
+  "description": "Analytics for EigenLayer operators and services, built on the Dune API.",
+  "repo": "https://github.com/ayushsingh82/Insight-Ops",
+  "live": "https://insight-ops.vercel.app/",
+  "image": "/projects/insightops.jpg"
+ },
+ {
+  "name": "Finbro",
+  "group": "Analytics",
+  "description": "SLA monitoring for Filecoin storage providers.",
+  "repo": "https://github.com/ayushsingh82/Finbro",
+  "live": "https://finbro-sla.vercel.app/sla",
+  "image": "/projects/finbro.jpg"
+ },
+ {
+  "name": "CoMargin",
+  "group": "DeFi",
+  "description": "Basket margin perps on Solana: two positions share one margin pool, so a winner protects a loser.",
+  "repo": "https://github.com/ayushsingh82/CoMargin",
+  "live": "https://co-margin.vercel.app",
+  "image": "/projects/comargin.jpg"
+ },
+ {
+  "name": "Sourcefolio",
+  "group": "DeFi",
+  "description": "AI drafts tokenized-stock baskets from X posts, with a source for every pick, published on BNB Chain.",
+  "repo": "https://github.com/ayushsingh82/Sourcefolio",
+  "live": "https://sourcefolio-bnb.vercel.app/",
+  "image": "/projects/sourcefolio.jpg"
+ },
+ {
+  "name": "SilentBid",
+  "group": "Privacy",
+  "description": "Sealed-bid token launches on Uniswap CCA, with bids kept private until reveal.",
+  "repo": "https://github.com/ayushsingh82/Silentbid",
+  "live": "https://silentbid.vercel.app/",
+  "image": "/projects/silentbid.jpg"
+ },
+ {
+  "name": "MNT-Stealth",
+  "group": "Privacy",
+  "description": "Private fund reception on Mantle using ERC-5564 stealth addresses.",
+  "repo": "https://github.com/ayushsingh82/MNT-Stealth",
+  "live": "https://mnt-stealth.vercel.app/",
+  "image": "/projects/mnt-stealth.jpg"
+ },
+ {
+  "name": "Confide",
+  "group": "Privacy",
+  "description": "AI IDE that runs completions in a trusted execution environment and returns an attestation receipt.",
+  "repo": "https://github.com/ayushsingh82/Confide",
+  "live": "https://confide-ide.vercel.app/",
+  "image": "/projects/confide.jpg"
+ },
+ {
+  "name": "ZeroGate",
+  "group": "Privacy",
+  "description": "Private API subscriptions on Stellar using x402 and zero-knowledge proofs.",
+  "repo": "https://github.com/ayushsingh82/ZeroGate",
+  "live": "https://zerogate-stellar.vercel.app/",
+  "image": "/projects/zerogate.jpg"
+ },
+ {
+  "name": "StableYield",
+  "group": "Stablecoin",
+  "description": "Fully collateralized stablecoin engine with optional yield strategies.",
+  "repo": "https://github.com/ayushsingh82/StableYield",
+  "live": "https://stable-yield-blond.vercel.app/",
+  "image": "/projects/stableyield.jpg"
+ },
+ {
+  "name": "Rails",
+  "group": "Stablecoin",
+  "description": "A map of companies rebuilding how money moves.",
+  "repo": "https://github.com/ayushsingh82/Rails",
+  "live": "https://railsmap.vercel.app/",
+  "image": "/projects/rails.jpg"
+ },
+ {
+  "name": "FloatPay",
+  "group": "Stablecoin",
+  "description": "Purpose-locked USDC vouchers for business spending on Base.",
+  "repo": "https://github.com/ayushsingh82/FloatPay",
+  "live": "https://float-pay.vercel.app/",
+  "image": "/projects/floatpay.jpg"
+ },
+ {
+  "name": "BestSearch",
+  "group": "AI apps",
+  "description": "Tracks how brands rank and get cited in AI search answers.",
+  "repo": "https://github.com/ayushsingh82/BestSearch",
+  "live": "https://bestsearch.vercel.app/",
+  "image": "/projects/bestsearch.jpg"
+ },
+ {
+  "name": "BestVideo",
+  "group": "AI apps",
+  "description": "Turns raw talking-head footage into a finished video with captions, B-roll and cuts.",
+  "repo": "https://github.com/ayushsingh82/BestVideo",
+  "live": "",
+  "image": ""
+ },
+ {
+  "name": "Supmem",
+  "group": "AI apps",
+  "description": "Graph-based long-term memory for AI agents, built on Neo4j.",
+  "repo": "https://github.com/ayushsingh82/supmem",
+  "live": "https://supmem.vercel.app/",
+  "image": "/projects/supmem.jpg"
+ }
+]
