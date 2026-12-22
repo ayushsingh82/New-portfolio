@@ -1,0 +1,137 @@
+{
+ "Sector": {
+  "param": "category",
+  "items": [
+   {
+    "value": "engineering",
+    "name": "Engineering",
+    "jobs": 35669
+   },
+   {
+    "value": "data-ai",
+    "name": "Data & AI",
+    "jobs": 14857
+   },
+   {
+    "value": "sales",
+    "name": "Sales",
+    "jobs": 12890
+   },
+   {
+    "value": "operations",
+    "name": "Operations",
+    "jobs": 12766
+   },
+   {
+    "value": "marketing",
+    "name": "Marketing",
+    "jobs": 8337
+   },
+   {
+    "value": "customer-success",
+    "name": "Customer success & support",
+    "jobs": 7913
+   },
+   {
+    "value": "healthcare",
+    "name": "Healthcare",
+    "jobs": 7621
+   },
+   {
+    "value": "finance",
+    "name": "Finance",
+    "jobs": 3734
+   }
+  ]
+ },
+ "Country": {
+  "param": "country",
+  "items": [
+   {
+    "value": "us",
+    "name": "United States",
+    "jobs": 66354
+   },
+   {
+    "value": "in",
+    "name": "India",
+    "jobs": 11883
+   },
+   {
+    "value": "gb",
+    "name": "United Kingdom",
+    "jobs": 6216
+   },
+   {
+    "value": "de",
+    "name": "Germany",
+    "jobs": 5720
+   },
+   {
+    "value": "ca",
+    "name": "Canada",
+    "jobs": 4223
+   },
+   {
+    "value": "fr",
+    "name": "France",
+    "jobs": 3706
+   },
+   {
+    "value": "br",
+    "name": "Brazil",
+    "jobs": 2406
+   },
+   {
+    "value": "sg",
+    "name": "Singapore",
+    "jobs": 1600
+   }
+  ]
+ },
+ "City": {
+  "param": "place",
+  "items": [
+   {
+    "value": "new-york",
+    "name": "New York",
+    "jobs": 9174
+   },
+   {
+    "value": "san-francisco",
+    "name": "San Francisco",
+    "jobs": 6897
+   },
+   {
+    "value": "bengaluru",
+    "name": "Bengaluru",
+    "jobs": 4553
+   },
+   {
+    "value": "london",
+    "name": "London",
+    "jobs": 3092
+   },
+   {
+    "value": "chicago",
+    "name": "Chicago",
+    "jobs": 2099
+   },
+   {
+    "value": "singapore",
+    "name": "Singapore",
+    "jobs": 1600
+   },
+   {
+    "value": "austin",
+    "name": "Austin",
+    "jobs": 1247
+   },
+   {
+    "value": "seattle",
+    "name": "Seattle",
+    "jobs": 1238
+   }
+  ]
+ }
+}
