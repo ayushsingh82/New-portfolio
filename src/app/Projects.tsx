@@ -6,14 +6,14 @@ import { useState } from "react";
 import projects from "@/data/projects.json";
 
 const groups = ["Featured", "Payments", "Cross-chain", "MCP", "Privacy", "Analytics", "DeFi", "Stablecoin", "AI apps", "All"];
-const featured = ["FreshRoles", "Sourcefolio", "CoMargin", "Confide", "AgentBazaar", "NeXchange", "Supmem", "BagsMCP"];
+const featured = ["FreshRoles", "Sourcefolio", "CoMargin", "Confide", "AgentBazaar", "NeXchange", "AshWallet", "ZeroGate"];
 
 export default function Projects() {
   const [group, setGroup] = useState(groups[0]);
   const shown =
     group === "Featured" ? featured.map((n) => projects.find((p) => p.name === n)!)
     : group === "All" ? projects
-    : projects.filter((p) => p.group === group);
+    : projects.filter((p) => p.group === group || p.tags?.includes(group));
 
   return (
     <section id="projects" className="work">
@@ -29,6 +29,7 @@ export default function Projects() {
           {shown.map((p, i) => (
             <li key={p.name} className={`card${i < 2 ? " big" : ""}`}>
               <span className="chip">{p.group}</span>
+              {p.tags?.map((t) => <span key={t} className="chip">{t}</span>)}
               <h3>{p.name}</h3>
               <p>{p.description}</p>
               <div className="links">
