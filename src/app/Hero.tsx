@@ -25,16 +25,16 @@ export default function Hero() {
       </nav>
       <div className="copy">
         <Image className="me" src="/me.png" alt="Ayush Singh" width={220} height={220} unoptimized priority />
-        <h1>I work on AI agents, wallets, on-chain payments and privacy.</h1>
+        <h1>I work on AI agents, MCP servers, blockchain, on-chain agentic payments and developer tools.</h1>
         <a className="btn" href="#projects">See my work</a>
       </div>
       <div className="info">
         <div className="two">
           <div>
             <small>What do I do?</small>
-            <h2>AI x Blockchain <br />engineer</h2>
+            <h2>LLMs, MCP servers, agentic payments and developer relations</h2>
           </div>
-          <p>Building at Superteam India, previously DevRel at NEAR. MCP servers, agentic payments, agent memory and verifiable compute.</p>
+          <p>Building at Superteam India, previously DevRel at NEAR. MCP servers, agentic payments, developer relations.</p>
         </div>
         <div className="rows3">
           {[["01", "AI agents", "#projects"], ["02", "Open source", "#open-source"], ["03", "Blockchain", "#blockchain"]].map(([n, label, href]) => (
