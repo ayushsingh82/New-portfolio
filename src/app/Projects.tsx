@@ -5,7 +5,7 @@ import { GitHubIcon, SiteIcon } from "./Icons";
 import { useState } from "react";
 import projects from "@/data/projects.json";
 
-const groups = ["Featured", "Payments", "Cross-chain", "MCP", "Privacy", "Analytics", "DeFi", "Stablecoin", "AI apps", "All"];
+const groups = ["Featured", "Payments", "Cross-chain", "MCP", "Privacy", "Analytics", "DeFi", "Stablecoin", "SaaS", "All"];
 const featured = ["FreshRoles", "Sourcefolio", "CoMargin", "Confide", "AgentBazaar", "NeXchange", "AshWallet", "ZeroGate"];
 
 export default function Projects() {
@@ -19,7 +19,7 @@ export default function Projects() {
     <section id="projects" className="work">
       <div className="inner">
         <h2>Projects</h2>
-        <p className="lead">The projects from my GitHub profile, plus FreshRoles.</p>
+        <p className="lead">The projects from my GitHub profile.</p>
         <div className="filters">
           {groups.map((g) => (
             <button key={g} aria-pressed={g === group} onClick={() => setGroup(g)}>{g}</button>

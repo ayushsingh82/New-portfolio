@@ -1,7 +1,7 @@
 [
  {
   "name": "FreshRoles",
-  "group": "Launched",
+  "group": "SaaS",
   "description": "Job search with 139,000+ open roles, a companies directory, a job map and a public MCP server.",
   "repo": "",
   "live": "https://www.freshroles.in/",
@@ -9,6 +9,14 @@
   "tags": [
    "MCP"
   ]
+ },
+ {
+  "name": "Best Edits",
+  "group": "SaaS",
+  "description": "AI video editor for Mac and Windows: AI cuts, captions and B-roll turn a raw take into a short.",
+  "repo": "",
+  "live": "https://bestedits.in/",
+  "image": ""
  },
  {
   "name": "NeXchange",
@@ -81,14 +89,6 @@
   "repo": "https://github.com/ayushsingh82/Pacifica-MCP",
   "live": "",
   "image": "/projects/pacifica-mcp.jpg"
- },
- {
-  "name": "Stellar-MCP",
-  "group": "MCP",
-  "description": "MCP server with live Stellar DeFi metrics: TVL, DEX volumes and token prices.",
-  "repo": "https://github.com/ayushsingh82/Stellar-MCP",
-  "live": "",
-  "image": ""
  },
  {
   "name": "MarketMind",
@@ -195,24 +195,8 @@
   "image": "/projects/floatpay.jpg"
  },
  {
-  "name": "BestSearch",
-  "group": "AI apps",
-  "description": "Tracks how brands rank and get cited in AI search answers.",
-  "repo": "https://github.com/ayushsingh82/BestSearch",
-  "live": "https://bestsearch.vercel.app/",
-  "image": "/projects/bestsearch.jpg"
- },
- {
-  "name": "BestVideo",
-  "group": "AI apps",
-  "description": "Turns raw talking-head footage into a finished video with captions, B-roll and cuts.",
-  "repo": "https://github.com/ayushsingh82/BestVideo",
-  "live": "",
-  "image": ""
- },
- {
   "name": "Supmem",
-  "group": "AI apps",
+  "group": "Payments",
   "description": "Graph-based long-term memory for AI agents, built on Neo4j.",
   "repo": "https://github.com/ayushsingh82/supmem",
   "live": "https://supmem.vercel.app/",
